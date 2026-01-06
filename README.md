@@ -6,7 +6,7 @@
     <samp>
       <b>Welcome</b>
       <br />
-      I'm Mozahidul Islam, Frontend intern at LemonHive
+      I'm Mozahidul Islam, Junior Software Engineer at LemonHive
       <br />
 
 
